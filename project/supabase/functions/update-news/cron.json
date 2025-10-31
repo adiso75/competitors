@@ -1,0 +1,8 @@
+{
+  "functions": [
+    {
+      "name": "update-news",
+      "schedule": "0 6 * * *"
+    }
+  ]
+}
